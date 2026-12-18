@@ -1,8 +1,8 @@
 work flow
 
-make file or repo on github
-clone
-changes
-add
-commit
-push
+make file or repo on github <br>
+clone <br>
+changes <br>
+add <br>
+commit <br>
+push <br>
